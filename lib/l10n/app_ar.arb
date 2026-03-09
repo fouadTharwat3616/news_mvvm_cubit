@@ -1,0 +1,15 @@
+{
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "news": "الأخبار",
+  "news_app":"تطبيق أخبار",
+  "categories": "فئات",
+  "pick": "أختر الفئة المفضلة",
+  "sports": "رياضة",
+  "health": "صحة",
+  "business": "أعمال",
+  "entertainment": "ترفيه",
+  "science": "علوم",
+  "technology": "تكنولوجيا"
+
+}
